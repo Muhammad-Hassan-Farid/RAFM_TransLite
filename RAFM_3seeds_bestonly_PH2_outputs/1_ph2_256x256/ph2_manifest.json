@@ -1,0 +1,1608 @@
+{
+ "source": "D:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2",
+ "layout": "x/ + y/ folders",
+ "size": 256,
+ "n": 200,
+ "items": [
+  {
+   "id": "IMD002",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD002.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD002_lesion.bmp",
+   "width": 765,
+   "height": 572,
+   "lesion_fraction": 0.2748663101604278
+  },
+  {
+   "id": "IMD003",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD003.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD003_lesion.bmp",
+   "width": 765,
+   "height": 574,
+   "lesion_fraction": 0.11358429550682062
+  },
+  {
+   "id": "IMD004",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD004.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD004_lesion.bmp",
+   "width": 765,
+   "height": 574,
+   "lesion_fraction": 0.19444330577759558
+  },
+  {
+   "id": "IMD006",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD006.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD006_lesion.bmp",
+   "width": 765,
+   "height": 574,
+   "lesion_fraction": 0.14702238619024846
+  },
+  {
+   "id": "IMD008",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD008.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD008_lesion.bmp",
+   "width": 766,
+   "height": 576,
+   "lesion_fraction": 0.11706737742964897
+  },
+  {
+   "id": "IMD009",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD009.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD009_lesion.bmp",
+   "width": 766,
+   "height": 575,
+   "lesion_fraction": 0.1137563855148144
+  },
+  {
+   "id": "IMD010",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD010.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD010_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.10964194869338079
+  },
+  {
+   "id": "IMD013",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD013.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD013_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.2021832118536769
+  },
+  {
+   "id": "IMD014",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD014.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD014_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.42355678746193065
+  },
+  {
+   "id": "IMD015",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD015.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD015_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.23138623686822024
+  },
+  {
+   "id": "IMD016",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD016.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD016_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.16833316223522568
+  },
+  {
+   "id": "IMD017",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD017.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD017_lesion.bmp",
+   "width": 764,
+   "height": 572,
+   "lesion_fraction": 0.4848126350089701
+  },
+  {
+   "id": "IMD018",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD018.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD018_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.09079378115411377
+  },
+  {
+   "id": "IMD019",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD019.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD019_lesion.bmp",
+   "width": 764,
+   "height": 574,
+   "lesion_fraction": 0.09500930368316399
+  },
+  {
+   "id": "IMD020",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD020.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD020_lesion.bmp",
+   "width": 764,
+   "height": 574,
+   "lesion_fraction": 0.11837112574566284
+  },
+  {
+   "id": "IMD021",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD021.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD021_lesion.bmp",
+   "width": 765,
+   "height": 572,
+   "lesion_fraction": 0.13435257552904611
+  },
+  {
+   "id": "IMD022",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD022.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD022_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.2738778815772964
+  },
+  {
+   "id": "IMD023",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD023.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD023_lesion.bmp",
+   "width": 764,
+   "height": 572,
+   "lesion_fraction": 0.8045825248050379
+  },
+  {
+   "id": "IMD024",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD024.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD024_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.08439471192781942
+  },
+  {
+   "id": "IMD025",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD025.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD025_lesion.bmp",
+   "width": 769,
+   "height": 577,
+   "lesion_fraction": 0.17550533790986517
+  },
+  {
+   "id": "IMD027",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD027.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD027_lesion.bmp",
+   "width": 765,
+   "height": 574,
+   "lesion_fraction": 0.22175536881419233
+  },
+  {
+   "id": "IMD030",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD030.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD030_lesion.bmp",
+   "width": 763,
+   "height": 553,
+   "lesion_fraction": 0.5302117130675287
+  },
+  {
+   "id": "IMD031",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD031.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD031_lesion.bmp",
+   "width": 762,
+   "height": 572,
+   "lesion_fraction": 0.6884142760127012
+  },
+  {
+   "id": "IMD032",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD032.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD032_lesion.bmp",
+   "width": 761,
+   "height": 570,
+   "lesion_fraction": 0.47640454618807204
+  },
+  {
+   "id": "IMD033",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD033.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD033_lesion.bmp",
+   "width": 761,
+   "height": 571,
+   "lesion_fraction": 0.29421146017200156
+  },
+  {
+   "id": "IMD035",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD035.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD035_lesion.bmp",
+   "width": 766,
+   "height": 575,
+   "lesion_fraction": 0.1473152457713702
+  },
+  {
+   "id": "IMD036",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD036.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD036_lesion.bmp",
+   "width": 763,
+   "height": 575,
+   "lesion_fraction": 0.4191874180865007
+  },
+  {
+   "id": "IMD037",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD037.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD037_lesion.bmp",
+   "width": 765,
+   "height": 574,
+   "lesion_fraction": 0.13548085901027077
+  },
+  {
+   "id": "IMD038",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD038.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD038_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.10559754154336444
+  },
+  {
+   "id": "IMD039",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD039.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD039_lesion.bmp",
+   "width": 764,
+   "height": 572,
+   "lesion_fraction": 0.07662331124373009
+  },
+  {
+   "id": "IMD040",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD040.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD040_lesion.bmp",
+   "width": 766,
+   "height": 572,
+   "lesion_fraction": 0.0813621756833245
+  },
+  {
+   "id": "IMD041",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD041.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD041_lesion.bmp",
+   "width": 764,
+   "height": 572,
+   "lesion_fraction": 0.23862949877347783
+  },
+  {
+   "id": "IMD042",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD042.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD042_lesion.bmp",
+   "width": 765,
+   "height": 572,
+   "lesion_fraction": 0.25166369578134284
+  },
+  {
+   "id": "IMD043",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD043.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD043_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.17251479998631214
+  },
+  {
+   "id": "IMD044",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD044.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD044_lesion.bmp",
+   "width": 761,
+   "height": 574,
+   "lesion_fraction": 0.4653674103851983
+  },
+  {
+   "id": "IMD045",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD045.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD045_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.09083712600805302
+  },
+  {
+   "id": "IMD047",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD047.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD047_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.229885136137061
+  },
+  {
+   "id": "IMD048",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD048.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD048_lesion.bmp",
+   "width": 767,
+   "height": 575,
+   "lesion_fraction": 0.13465676548948471
+  },
+  {
+   "id": "IMD049",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD049.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD049_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.13525369404606694
+  },
+  {
+   "id": "IMD050",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD050.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD050_lesion.bmp",
+   "width": 765,
+   "height": 573,
+   "lesion_fraction": 0.19560163797921729
+  },
+  {
+   "id": "IMD057",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD057.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD057_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.4106321526872374
+  },
+  {
+   "id": "IMD058",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD058.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD058_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.6424629689989859
+  },
+  {
+   "id": "IMD061",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD061.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD061_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.6801912132938767
+  },
+  {
+   "id": "IMD063",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD063.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD063_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.4832817253368101
+  },
+  {
+   "id": "IMD064",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD064.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD064_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.7916711936839056
+  },
+  {
+   "id": "IMD065",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD065.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD065_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.6901528321019846
+  },
+  {
+   "id": "IMD075",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD075.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD075_lesion.bmp",
+   "width": 766,
+   "height": 576,
+   "lesion_fraction": 0.23394437191760953
+  },
+  {
+   "id": "IMD076",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD076.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD076_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.2604415652614805
+  },
+  {
+   "id": "IMD078",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD078.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD078_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.2013458822251195
+  },
+  {
+   "id": "IMD080",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD080.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD080_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.6887245581631175
+  },
+  {
+   "id": "IMD085",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD085.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD085_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.2177099931709538
+  },
+  {
+   "id": "IMD088",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD088.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD088_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.4561324834964717
+  },
+  {
+   "id": "IMD090",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD090.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD090_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.7281028176155295
+  },
+  {
+   "id": "IMD091",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD091.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD091_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.6672911450034146
+  },
+  {
+   "id": "IMD092",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD092.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD092_lesion.bmp",
+   "width": 769,
+   "height": 575,
+   "lesion_fraction": 0.031351840334709107
+  },
+  {
+   "id": "IMD101",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD101.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD101_lesion.bmp",
+   "width": 768,
+   "height": 577,
+   "lesion_fraction": 0.569511391536684
+  },
+  {
+   "id": "IMD103",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD103.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD103_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.09231040851803564
+  },
+  {
+   "id": "IMD105",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD105.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD105_lesion.bmp",
+   "width": 768,
+   "height": 574,
+   "lesion_fraction": 0.09762222343205575
+  },
+  {
+   "id": "IMD107",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD107.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD107_lesion.bmp",
+   "width": 767,
+   "height": 575,
+   "lesion_fraction": 0.12055098917294937
+  },
+  {
+   "id": "IMD108",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD108.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD108_lesion.bmp",
+   "width": 763,
+   "height": 575,
+   "lesion_fraction": 0.1392033734115904
+  },
+  {
+   "id": "IMD112",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD112.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD112_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.39840241561639866
+  },
+  {
+   "id": "IMD118",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD118.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD118_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.1677517361111111
+  },
+  {
+   "id": "IMD120",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD120.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD120_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.3524576822916667
+  },
+  {
+   "id": "IMD125",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD125.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD125_lesion.bmp",
+   "width": 765,
+   "height": 575,
+   "lesion_fraction": 0.17067803353225347
+  },
+  {
+   "id": "IMD126",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD126.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD126_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.21641179559611762
+  },
+  {
+   "id": "IMD132",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD132.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD132_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.06460959003331884
+  },
+  {
+   "id": "IMD133",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD133.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD133_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10462163189917427
+  },
+  {
+   "id": "IMD134",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD134.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD134_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.13039620454874692
+  },
+  {
+   "id": "IMD135",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD135.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD135_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.48305311096624653
+  },
+  {
+   "id": "IMD137",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD137.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD137_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.12968772635086195
+  },
+  {
+   "id": "IMD138",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD138.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD138_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.24323663624511083
+  },
+  {
+   "id": "IMD139",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD139.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD139_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10349893162393162
+  },
+  {
+   "id": "IMD140",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD140.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD140_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.1137164095320875
+  },
+  {
+   "id": "IMD142",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD142.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD142_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.14208722656815878
+  },
+  {
+   "id": "IMD143",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD143.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD143_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.058638454295233955
+  },
+  {
+   "id": "IMD144",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD144.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD144_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.05884443357960307
+  },
+  {
+   "id": "IMD146",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD146.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD146_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.15008872953788208
+  },
+  {
+   "id": "IMD147",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD147.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD147_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.4758596805736636
+  },
+  {
+   "id": "IMD149",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD149.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD149_lesion.bmp",
+   "width": 765,
+   "height": 575,
+   "lesion_fraction": 0.3654515487354362
+  },
+  {
+   "id": "IMD150",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD150.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD150_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.39723897218600607
+  },
+  {
+   "id": "IMD152",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD152.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD152_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.36799874563699825
+  },
+  {
+   "id": "IMD153",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD153.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD153_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.44212659976730656
+  },
+  {
+   "id": "IMD154",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD154.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD154_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.5839786940081443
+  },
+  {
+   "id": "IMD155",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD155.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD155_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.3970963711429813
+  },
+  {
+   "id": "IMD156",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD156.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD156_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.058744839200347676
+  },
+  {
+   "id": "IMD157",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD157.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD157_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.25848589381428366
+  },
+  {
+   "id": "IMD159",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD159.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD159_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.3218259162303665
+  },
+  {
+   "id": "IMD160",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD160.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD160_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5373976894104012
+  },
+  {
+   "id": "IMD161",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD161.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD161_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5055931297986382
+  },
+  {
+   "id": "IMD162",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD162.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD162_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.1558448319571201
+  },
+  {
+   "id": "IMD164",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD164.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD164_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.22576461321164712
+  },
+  {
+   "id": "IMD166",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD166.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD166_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.5085659002959253
+  },
+  {
+   "id": "IMD168",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD168.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD168_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.23733793278284804
+  },
+  {
+   "id": "IMD169",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD169.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD169_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.2215612777053455
+  },
+  {
+   "id": "IMD170",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD170.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD170_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.7301309213385485
+  },
+  {
+   "id": "IMD171",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD171.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD171_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.14056162175865566
+  },
+  {
+   "id": "IMD173",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD173.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD173_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.26888231277031643
+  },
+  {
+   "id": "IMD175",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD175.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD175_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.22945413226133565
+  },
+  {
+   "id": "IMD176",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD176.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD176_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.32773341300883674
+  },
+  {
+   "id": "IMD177",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD177.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD177_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.14923538678835288
+  },
+  {
+   "id": "IMD182",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD182.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD182_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.30378549181515285
+  },
+  {
+   "id": "IMD196",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD196.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD196_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10206613066782558
+  },
+  {
+   "id": "IMD197",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD197.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD197_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.26058416630450526
+  },
+  {
+   "id": "IMD198",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD198.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD198_lesion.bmp",
+   "width": 765,
+   "height": 575,
+   "lesion_fraction": 0.12227337311736289
+  },
+  {
+   "id": "IMD199",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD199.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD199_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.16335968057366362
+  },
+  {
+   "id": "IMD200",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD200.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD200_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.16022924815297696
+  },
+  {
+   "id": "IMD203",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD203.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD203_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.10690644206692465
+  },
+  {
+   "id": "IMD204",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD204.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD204_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.04268609150921921
+  },
+  {
+   "id": "IMD206",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD206.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD206_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.09454586842704302
+  },
+  {
+   "id": "IMD207",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD207.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD207_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.204680173002504
+  },
+  {
+   "id": "IMD208",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD208.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD208_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.2499977394386574
+  },
+  {
+   "id": "IMD210",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD210.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD210_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.3661905924479167
+  },
+  {
+   "id": "IMD211",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD211.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD211_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.29461669921875
+  },
+  {
+   "id": "IMD219",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD219.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD219_lesion.bmp",
+   "width": 764,
+   "height": 575,
+   "lesion_fraction": 0.7051809697245618
+  },
+  {
+   "id": "IMD226",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD226.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD226_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.26952955236853543
+  },
+  {
+   "id": "IMD240",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD240.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD240_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.9332264957264957
+  },
+  {
+   "id": "IMD242",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD242.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD242_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.2934322033898305
+  },
+  {
+   "id": "IMD243",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD243.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD243_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.31770154280747503
+  },
+  {
+   "id": "IMD251",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD251.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD251_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.1130517379290285
+  },
+  {
+   "id": "IMD254",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD254.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD254_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.34579061227457825
+  },
+  {
+   "id": "IMD256",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD256.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD256_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.21351439790575916
+  },
+  {
+   "id": "IMD278",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD278.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD278_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10951533753440533
+  },
+  {
+   "id": "IMD279",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD279.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD279_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10904000072432275
+  },
+  {
+   "id": "IMD280",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD280.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD280_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.10623777705345502
+  },
+  {
+   "id": "IMD284",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD284.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD284_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.8629851164641203
+  },
+  {
+   "id": "IMD285",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD285.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD285_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.4483874764595104
+  },
+  {
+   "id": "IMD304",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD304.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD304_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.150416938287701
+  },
+  {
+   "id": "IMD305",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD305.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD305_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.19419998551354484
+  },
+  {
+   "id": "IMD306",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD306.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD306_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.07886290380993771
+  },
+  {
+   "id": "IMD312",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD312.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD312_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.1801979211936839
+  },
+  {
+   "id": "IMD328",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD328.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD328_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.055564645142524724
+  },
+  {
+   "id": "IMD331",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD331.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD331_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.100021815008726
+  },
+  {
+   "id": "IMD339",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD339.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD339_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.15429573880162886
+  },
+  {
+   "id": "IMD347",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD347.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD347_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5377530602636534
+  },
+  {
+   "id": "IMD348",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD348.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD348_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.7459188939591482
+  },
+  {
+   "id": "IMD349",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD349.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD349_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.6021272454005505
+  },
+  {
+   "id": "IMD356",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD356.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD356_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.201250814863103
+  },
+  {
+   "id": "IMD360",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD360.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD360_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.1419061458786035
+  },
+  {
+   "id": "IMD364",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD364.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD364_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.11955852527886426
+  },
+  {
+   "id": "IMD365",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD365.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD365_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.13233829494422714
+  },
+  {
+   "id": "IMD367",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD367.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD367_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.21078924018542664
+  },
+  {
+   "id": "IMD368",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD368.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD368_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.17366543531797768
+  },
+  {
+   "id": "IMD369",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD369.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD369_lesion.bmp",
+   "width": 766,
+   "height": 576,
+   "lesion_fraction": 0.25540551566579633
+  },
+  {
+   "id": "IMD370",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD370.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD370_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.29256980660582355
+  },
+  {
+   "id": "IMD371",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD371.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD371_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.46438245346131474
+  },
+  {
+   "id": "IMD372",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD372.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD372_lesion.bmp",
+   "width": 765,
+   "height": 575,
+   "lesion_fraction": 0.15766751918158567
+  },
+  {
+   "id": "IMD374",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD374.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD374_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.08941538099377082
+  },
+  {
+   "id": "IMD375",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD375.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD375_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.12162510864841374
+  },
+  {
+   "id": "IMD376",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD376.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD376_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.14841373315949588
+  },
+  {
+   "id": "IMD378",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD378.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD378_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.503732525713458
+  },
+  {
+   "id": "IMD379",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD379.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD379_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.21542716934666087
+  },
+  {
+   "id": "IMD380",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD380.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD380_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.15419020715630885
+  },
+  {
+   "id": "IMD381",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD381.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD381_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.3457690496885412
+  },
+  {
+   "id": "IMD382",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD382.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD382_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.2594886281326959
+  },
+  {
+   "id": "IMD383",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD383.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD383_lesion.bmp",
+   "width": 765,
+   "height": 575,
+   "lesion_fraction": 0.10124467178175618
+  },
+  {
+   "id": "IMD384",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD384.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD384_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.12182203389830508
+  },
+  {
+   "id": "IMD385",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD385.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD385_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.22486147327249023
+  },
+  {
+   "id": "IMD386",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD386.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD386_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.12178129074315515
+  },
+  {
+   "id": "IMD388",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD388.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD388_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.40692905258583223
+  },
+  {
+   "id": "IMD389",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD389.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD389_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5411800123134869
+  },
+  {
+   "id": "IMD390",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD390.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD390_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.1837176770969144
+  },
+  {
+   "id": "IMD392",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD392.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD392_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.13934611763001595
+  },
+  {
+   "id": "IMD393",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD393.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD393_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5272481167608286
+  },
+  {
+   "id": "IMD394",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD394.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD394_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.20923194625525135
+  },
+  {
+   "id": "IMD395",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD395.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD395_lesion.bmp",
+   "width": 766,
+   "height": 576,
+   "lesion_fraction": 0.32004279083260806
+  },
+  {
+   "id": "IMD396",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD396.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD396_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.19721497899464002
+  },
+  {
+   "id": "IMD397",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD397.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD397_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.3491776077835648
+  },
+  {
+   "id": "IMD398",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD398.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD398_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.7526561595775463
+  },
+  {
+   "id": "IMD399",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD399.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD399_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.18862123842592593
+  },
+  {
+   "id": "IMD400",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD400.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD400_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.45748336226851855
+  },
+  {
+   "id": "IMD402",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD402.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD402_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.2446266456886574
+  },
+  {
+   "id": "IMD403",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD403.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD403_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.7272858796296297
+  },
+  {
+   "id": "IMD404",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD404.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD404_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.46398021556712965
+  },
+  {
+   "id": "IMD405",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD405.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD405_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.16420943648726852
+  },
+  {
+   "id": "IMD406",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD406.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD406_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.47515799290163696
+  },
+  {
+   "id": "IMD407",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD407.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD407_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.37477591264667537
+  },
+  {
+   "id": "IMD408",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD408.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD408_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.8778143988715278
+  },
+  {
+   "id": "IMD409",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD409.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD409_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.6514847366898148
+  },
+  {
+   "id": "IMD410",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD410.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD410_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.5453988534432871
+  },
+  {
+   "id": "IMD411",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD411.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD411_lesion.bmp",
+   "width": 764,
+   "height": 576,
+   "lesion_fraction": 0.9569653504944735
+  },
+  {
+   "id": "IMD413",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD413.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD413_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.9459160698784722
+  },
+  {
+   "id": "IMD417",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD417.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD417_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.9412502712673612
+  },
+  {
+   "id": "IMD418",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD418.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD418_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.5672200520833334
+  },
+  {
+   "id": "IMD419",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD419.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD419_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.8035233109085648
+  },
+  {
+   "id": "IMD420",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD420.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD420_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.7303263346354166
+  },
+  {
+   "id": "IMD421",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD421.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD421_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.8925826461226852
+  },
+  {
+   "id": "IMD423",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD423.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD423_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.6558837890625
+  },
+  {
+   "id": "IMD424",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD424.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD424_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.9831045645254629
+  },
+  {
+   "id": "IMD425",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD425.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD425_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.8476359049479166
+  },
+  {
+   "id": "IMD426",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD426.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD426_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.57421875
+  },
+  {
+   "id": "IMD427",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD427.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD427_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.32851607711226855
+  },
+  {
+   "id": "IMD429",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD429.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD429_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.18043332609010576
+  },
+  {
+   "id": "IMD430",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD430.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD430_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.19269701579023613
+  },
+  {
+   "id": "IMD431",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD431.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD431_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.44152225481674634
+  },
+  {
+   "id": "IMD432",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD432.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD432_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.20760222004925394
+  },
+  {
+   "id": "IMD433",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD433.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD433_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.11843129798638273
+  },
+  {
+   "id": "IMD434",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD434.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD434_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.1968700267650463
+  },
+  {
+   "id": "IMD435",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD435.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD435_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.7788040726273148
+  },
+  {
+   "id": "IMD436",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD436.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD436_lesion.bmp",
+   "width": 767,
+   "height": 576,
+   "lesion_fraction": 0.5532603578154426
+  },
+  {
+   "id": "IMD437",
+   "image": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\x\\IMD437.bmp",
+   "mask": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\PH2\\y\\IMD437_lesion.bmp",
+   "width": 768,
+   "height": 576,
+   "lesion_fraction": 0.4922078450520833
+  }
+ ]
+}

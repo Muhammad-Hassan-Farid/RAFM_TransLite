@@ -1,0 +1,12 @@
+{
+  "root": "D:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\ISIC2016_256x256\\ISIC2016_256x256",
+  "val_copy": 0,
+  "val_frac": 0.1,
+  "split_seed": 42,
+  "n_train": 4860,
+  "n_val": 90,
+  "n_test": 379,
+  "train_lesions": 810,
+  "val_lesions": 90,
+  "excluded_items": 0
+}

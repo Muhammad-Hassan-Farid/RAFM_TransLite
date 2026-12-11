@@ -1,0 +1,107 @@
+
+=== Thu Dec 10 15:21:11 2026 ===
+$ d:\Research Work\Skin Data\RAFM_Reviewer_Essential_OneSeed_code\RAFM_Reviewer_Essential_OneSeed\.venv\Scripts\python.exe d:\Research Work\Skin Data\RAFM_Reviewer_Essential_OneSeed_code\RAFM_Reviewer_Essential_OneSeed\scripts\train_from_manifest.py --manifest d:\Research Work\Skin Data\RAFM_Reviewer_Essential_OneSeed_code\RAFM_Reviewer_Essential_OneSeed\RAFM_3seeds_bestonly_outputs\1_splits\isic2018\split_manifest.json --runs-dir d:\Research Work\Skin Data\RAFM_Reviewer_Essential_OneSeed_code\RAFM_Reviewer_Essential_OneSeed\RAFM_3seeds_bestonly_outputs\3_training_runs\isic2018 --dataset-name isic2018 --variants rafm_translite --seeds 42 123 2024 --gpus 0
+isic2018: train 5601, val 208, test 1000; 3 run(s) on GPU(s) [0]: [('rafm_translite', 42), ('rafm_translite', 123), ('rafm_translite', 2024)]
+[rafm_translite s42] 15:21:37 start on 1 GPU [0]: batch 24, no data parallelism
+[rafm_translite s42] 15:23:00 ep   1 | train 0.4812 | val 0.3369 dice 0.7507 J 0.6369 | 82s *
+[rafm_translite s42] 15:23:43 ep   2 | train 0.2641 | val 0.2357 dice 0.8133 J 0.7250 | 43s *
+[rafm_translite s42] 15:24:26 ep   3 | train 0.1977 | val 0.3547 dice 0.7653 J 0.6671 | 43s
+[rafm_translite s42] 15:25:09 ep   4 | train 0.1773 | val 0.2012 dice 0.8493 J 0.7685 | 43s *
+[rafm_translite s42] 15:25:53 ep   5 | train 0.1631 | val 0.1860 dice 0.8501 J 0.7680 | 43s *
+[rafm_translite s42] 15:26:36 ep   6 | train 0.1518 | val 0.1821 dice 0.8453 J 0.7601 | 43s *
+[rafm_translite s42] 15:27:20 ep   7 | train 0.1459 | val 0.1759 dice 0.8538 J 0.7730 | 43s *
+[rafm_translite s42] 15:28:03 ep   8 | train 0.1401 | val 0.1698 dice 0.8567 J 0.7768 | 43s *
+[rafm_translite s42] 15:28:47 ep   9 | train 0.1384 | val 0.1864 dice 0.8467 J 0.7612 | 43s
+[rafm_translite s42] 15:29:30 ep  10 | train 0.1288 | val 0.1812 dice 0.8526 J 0.7726 | 43s
+[rafm_translite s42] 15:30:13 ep  11 | train 0.1259 | val 0.1602 dice 0.8657 J 0.7879 | 43s *
+[rafm_translite s42] 15:30:57 ep  12 | train 0.1175 | val 0.1565 dice 0.8704 J 0.7941 | 44s *
+[rafm_translite s42] 15:31:41 ep  13 | train 0.1156 | val 0.1452 dice 0.8813 J 0.8084 | 44s *
+[rafm_translite s42] 15:32:24 ep  14 | train 0.1095 | val 0.1525 dice 0.8753 J 0.8008 | 44s
+[rafm_translite s42] 15:33:08 ep  15 | train 0.1056 | val 0.1517 dice 0.8751 J 0.8003 | 44s
+[rafm_translite s42] 15:33:51 ep  16 | train 0.1042 | val 0.1580 dice 0.8610 J 0.7799 | 43s
+[rafm_translite s42] 15:34:34 ep  17 | train 0.0996 | val 0.1649 dice 0.8666 J 0.7880 | 43s
+[rafm_translite s42] 15:35:17 ep  18 | train 0.0978 | val 0.1587 dice 0.8724 J 0.7996 | 43s
+[rafm_translite s42] 15:36:01 ep  19 | train 0.0961 | val 0.1717 dice 0.8596 J 0.7765 | 43s
+[rafm_translite s42] 15:36:44 ep  20 | train 0.0979 | val 0.1462 dice 0.8809 J 0.8095 | 44s
+[rafm_translite s42] 15:37:28 ep  21 | train 0.0932 | val 0.1624 dice 0.8729 J 0.7995 | 43s
+[rafm_translite s42] 15:38:11 ep  22 | train 0.0911 | val 0.1597 dice 0.8785 J 0.8063 | 43s
+[rafm_translite s42] 15:38:11 early stop at epoch 22; best epoch 13 (val loss 0.1452)
+[rafm_translite s42] 15:38:37 [rafm_translite seed 42] TEST dice 0.9181  J 0.8568
+[rafm_translite s123] 15:38:38 start on 1 GPU [0]: batch 24, no data parallelism
+[rafm_translite s123] 15:39:54 ep   1 | train 0.4756 | val 0.3623 dice 0.7431 J 0.6368 | 77s *
+[rafm_translite s123] 15:40:38 ep   2 | train 0.2830 | val 0.2669 dice 0.7951 J 0.7001 | 43s *
+[rafm_translite s123] 15:41:21 ep   3 | train 0.2131 | val 0.2206 dice 0.8322 J 0.7485 | 43s *
+[rafm_translite s123] 15:42:04 ep   4 | train 0.1821 | val 0.2045 dice 0.8425 J 0.7571 | 43s *
+[rafm_translite s123] 15:42:48 ep   5 | train 0.1668 | val 0.2042 dice 0.8400 J 0.7524 | 43s *
+[rafm_translite s123] 15:43:31 ep   6 | train 0.1602 | val 0.1782 dice 0.8538 J 0.7752 | 43s *
+[rafm_translite s123] 15:44:15 ep   7 | train 0.1506 | val 0.1712 dice 0.8574 J 0.7783 | 43s *
+[rafm_translite s123] 15:44:58 ep   8 | train 0.1429 | val 0.1763 dice 0.8614 J 0.7870 | 44s
+[rafm_translite s123] 15:45:42 ep   9 | train 0.1408 | val 0.1768 dice 0.8557 J 0.7749 | 44s
+[rafm_translite s123] 15:46:28 ep  10 | train 0.1319 | val 0.1505 dice 0.8702 J 0.7931 | 47s *
+[rafm_translite s123] 15:47:19 ep  11 | train 0.1272 | val 0.1618 dice 0.8695 J 0.7940 | 51s
+[rafm_translite s123] 15:48:04 ep  12 | train 0.1240 | val 0.1740 dice 0.8529 J 0.7682 | 44s
+[rafm_translite s123] 15:48:47 ep  13 | train 0.1207 | val 0.1743 dice 0.8644 J 0.7898 | 44s
+[rafm_translite s123] 15:49:31 ep  14 | train 0.1162 | val 0.1832 dice 0.8556 J 0.7760 | 43s
+[rafm_translite s123] 15:50:15 ep  15 | train 0.1113 | val 0.1608 dice 0.8703 J 0.7933 | 44s
+[rafm_translite s123] 15:50:58 ep  16 | train 0.1118 | val 0.1574 dice 0.8682 J 0.7891 | 44s
+[rafm_translite s123] 15:51:42 ep  17 | train 0.1073 | val 0.1548 dice 0.8711 J 0.7944 | 43s
+[rafm_translite s123] 15:52:25 ep  18 | train 0.1038 | val 0.1836 dice 0.8524 J 0.7697 | 44s
+[rafm_translite s123] 15:53:09 ep  19 | train 0.1017 | val 0.1632 dice 0.8653 J 0.7860 | 44s
+[rafm_translite s123] 15:53:09 early stop at epoch 19; best epoch 10 (val loss 0.1505)
+[rafm_translite s123] 15:53:35 [rafm_translite seed 123] TEST dice 0.9161  J 0.8555
+[rafm_translite s2024] 15:53:35 start on 1 GPU [0]: batch 24, no data parallelism
+[rafm_translite s2024] 15:54:53 ep   1 | train 0.4473 | val 0.3605 dice 0.7433 J 0.6318 | 77s *
+[rafm_translite s2024] 15:55:36 ep   2 | train 0.2723 | val 0.2470 dice 0.7962 J 0.6973 | 43s *
+[rafm_translite s2024] 15:56:20 ep   3 | train 0.2025 | val 0.2546 dice 0.8038 J 0.7018 | 43s
+[rafm_translite s2024] 15:57:03 ep   4 | train 0.1805 | val 0.1950 dice 0.8471 J 0.7664 | 43s *
+[rafm_translite s2024] 15:57:46 ep   5 | train 0.1664 | val 0.1914 dice 0.8540 J 0.7739 | 43s *
+[rafm_translite s2024] 15:58:30 ep   6 | train 0.1569 | val 0.1827 dice 0.8506 J 0.7678 | 44s *
+[rafm_translite s2024] 15:59:14 ep   7 | train 0.1494 | val 0.1759 dice 0.8503 J 0.7679 | 43s *
+[rafm_translite s2024] 15:59:57 ep   8 | train 0.1418 | val 0.1660 dice 0.8654 J 0.7882 | 43s *
+[rafm_translite s2024] 16:00:41 ep   9 | train 0.1367 | val 0.1854 dice 0.8532 J 0.7763 | 44s
+[rafm_translite s2024] 16:01:24 ep  10 | train 0.1308 | val 0.1605 dice 0.8694 J 0.7934 | 43s *
+[rafm_translite s2024] 16:02:12 ep  11 | train 0.1286 | val 0.1785 dice 0.8576 J 0.7814 | 47s
+[rafm_translite s2024] 16:03:01 ep  12 | train 0.1245 | val 0.1513 dice 0.8721 J 0.7961 | 50s *
+[rafm_translite s2024] 16:03:45 ep  13 | train 0.1184 | val 0.1616 dice 0.8680 J 0.7885 | 44s
+[rafm_translite s2024] 16:04:28 ep  14 | train 0.1135 | val 0.1551 dice 0.8729 J 0.7987 | 43s
+[rafm_translite s2024] 16:05:12 ep  15 | train 0.1127 | val 0.1657 dice 0.8651 J 0.7895 | 44s
+[rafm_translite s2024] 16:05:56 ep  16 | train 0.1053 | val 0.1524 dice 0.8790 J 0.8071 | 44s
+[rafm_translite s2024] 16:06:42 ep  17 | train 0.1036 | val 0.1574 dice 0.8671 J 0.7883 | 46s
+[rafm_translite s2024] 16:07:29 ep  18 | train 0.1040 | val 0.1616 dice 0.8681 J 0.7909 | 47s
+[rafm_translite s2024] 16:08:13 ep  19 | train 0.0981 | val 0.1504 dice 0.8785 J 0.8078 | 45s *
+[rafm_translite s2024] 16:09:01 ep  20 | train 0.0929 | val 0.1663 dice 0.8710 J 0.7963 | 47s
+[rafm_translite s2024] 16:09:51 ep  21 | train 0.0880 | val 0.1455 dice 0.8840 J 0.8137 | 50s *
+[rafm_translite s2024] 16:10:39 ep  22 | train 0.0931 | val 0.1565 dice 0.8709 J 0.7950 | 48s
+[rafm_translite s2024] 16:11:23 ep  23 | train 0.0883 | val 0.1502 dice 0.8789 J 0.8075 | 44s
+[rafm_translite s2024] 16:12:07 ep  24 | train 0.0870 | val 0.1445 dice 0.8826 J 0.8113 | 44s *
+[rafm_translite s2024] 16:12:51 ep  25 | train 0.0882 | val 0.1569 dice 0.8724 J 0.7999 | 44s
+[rafm_translite s2024] 16:13:35 ep  26 | train 0.0855 | val 0.1463 dice 0.8819 J 0.8108 | 44s
+[rafm_translite s2024] 16:14:19 ep  27 | train 0.0803 | val 0.1469 dice 0.8805 J 0.8096 | 44s
+[rafm_translite s2024] 16:15:03 ep  28 | train 0.0789 | val 0.1599 dice 0.8778 J 0.8050 | 44s
+[rafm_translite s2024] 16:15:47 ep  29 | train 0.0789 | val 0.1429 dice 0.8876 J 0.8190 | 44s *
+[rafm_translite s2024] 16:16:31 ep  30 | train 0.0743 | val 0.1432 dice 0.8855 J 0.8158 | 44s
+[rafm_translite s2024] 16:17:15 ep  31 | train 0.0753 | val 0.1650 dice 0.8810 J 0.8126 | 44s
+[rafm_translite s2024] 16:17:58 ep  32 | train 0.0710 | val 0.1515 dice 0.8773 J 0.8043 | 44s
+[rafm_translite s2024] 16:18:42 ep  33 | train 0.0736 | val 0.1496 dice 0.8793 J 0.8097 | 43s
+[rafm_translite s2024] 16:19:25 ep  34 | train 0.0702 | val 0.1740 dice 0.8655 J 0.7860 | 44s
+[rafm_translite s2024] 16:20:09 ep  35 | train 0.0693 | val 0.1521 dice 0.8797 J 0.8067 | 44s
+[rafm_translite s2024] 16:20:52 ep  36 | train 0.0733 | val 0.1499 dice 0.8745 J 0.8021 | 44s
+[rafm_translite s2024] 16:21:36 ep  37 | train 0.0652 | val 0.1563 dice 0.8783 J 0.8073 | 44s
+[rafm_translite s2024] 16:22:20 ep  38 | train 0.0642 | val 0.1503 dice 0.8835 J 0.8145 | 44s
+[rafm_translite s2024] 16:22:20 early stop at epoch 38; best epoch 29 (val loss 0.1429)
+[rafm_translite s2024] 16:22:45 [rafm_translite seed 2024] TEST dice 0.9464  J 0.9020
+
+finished in 61.5 min: 3/3 run(s) have results
+
+=== isic2018 / rafm_translite (test, per-image mean, 3 seed(s)) ===
+         acc    dice  jaccard    sens    spec
+seed                                         
+42    0.9533  0.9181   0.8568  0.9537  0.9316
+123   0.9514  0.9161   0.8555  0.9233  0.9666
+2024  0.9724  0.9464   0.9020  0.9419  0.9635
+               mean ± SD
+acc      0.9590 ± 0.0116
+dice     0.9269 ± 0.0169
+jaccard  0.8714 ± 0.0265
+sens     0.9396 ± 0.0153
+spec     0.9539 ± 0.0194

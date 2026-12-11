@@ -1,0 +1,63 @@
+{
+  "runs_dir": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\RAFM_3seeds_bestonly_outputs\\3_training_runs\\isic2016",
+  "batch_size": 24,
+  "num_workers": 4,
+  "lr": 0.001,
+  "max_epochs": 200,
+  "patience": 9,
+  "start_from": 10,
+  "loss": "bce_dice",
+  "amp": false,
+  "force_retrain": false,
+  "threshold": 0.5,
+  "augment": false,
+  "no_cache": false,
+  "epoch_test": false,
+  "bce_weight": 0.5,
+  "dice_weight": 0.5,
+  "dice_smooth": 1.0,
+  "data_layout": "grouped_manifest",
+  "dataset_name": "isic2016",
+  "split_seed": 42,
+  "val_frac": 0.1,
+  "model_kwargs": {
+    "widths": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "window": 8,
+    "fmtb_depth": 2,
+    "mlp_ratio": 8.0,
+    "heads": 4,
+    "focal_level": 2,
+    "region_kernel": 3,
+    "focal_window": 3,
+    "focal_factor": 2
+  },
+  "variants": [
+    "rafm_translite"
+  ],
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "gpus": [
+    0
+  ],
+  "manifest": "d:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\RAFM_3seeds_bestonly_outputs\\1_splits\\isic2016\\split_manifest.json",
+  "split_info": {
+    "root": "D:\\Research Work\\Skin Data\\RAFM_Reviewer_Essential_OneSeed_code\\RAFM_Reviewer_Essential_OneSeed\\data\\ISIC2016_256x256\\ISIC2016_256x256",
+    "val_copy": 0,
+    "val_frac": 0.1,
+    "split_seed": 42,
+    "n_train": 4860,
+    "n_val": 90,
+    "n_test": 379,
+    "train_lesions": 810,
+    "val_lesions": 90,
+    "excluded_items": 0
+  }
+}

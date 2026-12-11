@@ -1,0 +1,13 @@
+# GPU (CUDA 13.2) build of PyTorch. The "+cu132" pin makes pip fail instead of silently
+# installing the CPU-only build. Needs an NVIDIA driver that supports CUDA 13.2.
+# Install with:   python -m pip install -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0+cu132
+
+numpy>=1.24,<2.0
+pandas>=2.0
+Pillow>=10.0
+matplotlib>=3.7
+scipy>=1.10
+python-docx>=1.1   # scripts/make_results_report.py
+ipykernel>=6.0     # run the .ipynb notebook with this environment

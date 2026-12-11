@@ -1,0 +1,29 @@
+14:03:21 start on 1 GPU [0]: batch 24, no data parallelism
+14:05:08 ep   1 | train 0.4549 | val 0.3001 dice 0.7805 J 0.6747 | 106s *
+14:06:04 ep   2 | train 0.2260 | val 0.1857 dice 0.8409 J 0.7535 | 55s *
+14:06:59 ep   3 | train 0.1724 | val 0.1607 dice 0.8587 J 0.7739 | 56s *
+14:07:55 ep   4 | train 0.1536 | val 0.1478 dice 0.8730 J 0.7964 | 56s *
+14:08:51 ep   5 | train 0.1440 | val 0.1499 dice 0.8675 J 0.7882 | 56s
+14:09:46 ep   6 | train 0.1356 | val 0.1400 dice 0.8763 J 0.7996 | 56s *
+14:10:42 ep   7 | train 0.1261 | val 0.1307 dice 0.8839 J 0.8094 | 56s *
+14:11:38 ep   8 | train 0.1239 | val 0.1300 dice 0.8797 J 0.8043 | 56s *
+14:12:33 ep   9 | train 0.1175 | val 0.1304 dice 0.8835 J 0.8091 | 55s
+14:13:29 ep  10 | train 0.1128 | val 0.1339 dice 0.8786 J 0.8061 | 56s
+14:14:24 ep  11 | train 0.1051 | val 0.1303 dice 0.8850 J 0.8104 | 55s
+14:15:20 ep  12 | train 0.0998 | val 0.1290 dice 0.8835 J 0.8083 | 56s *
+14:16:16 ep  13 | train 0.1005 | val 0.1249 dice 0.8864 J 0.8129 | 56s *
+14:17:12 ep  14 | train 0.0917 | val 0.1230 dice 0.8870 J 0.8154 | 56s *
+14:18:07 ep  15 | train 0.0919 | val 0.1312 dice 0.8853 J 0.8107 | 56s
+14:19:03 ep  16 | train 0.0874 | val 0.1251 dice 0.8872 J 0.8161 | 55s
+14:19:58 ep  17 | train 0.0843 | val 0.1224 dice 0.8911 J 0.8213 | 56s *
+14:20:54 ep  18 | train 0.0774 | val 0.1273 dice 0.8885 J 0.8196 | 56s
+14:21:50 ep  19 | train 0.0751 | val 0.1260 dice 0.8879 J 0.8168 | 56s
+14:22:46 ep  20 | train 0.0831 | val 0.1373 dice 0.8799 J 0.8050 | 56s
+14:23:42 ep  21 | train 0.0725 | val 0.1266 dice 0.8922 J 0.8217 | 56s
+14:24:37 ep  22 | train 0.0669 | val 0.1293 dice 0.8944 J 0.8261 | 56s
+14:25:33 ep  23 | train 0.0700 | val 0.1384 dice 0.8900 J 0.8188 | 56s
+14:26:29 ep  24 | train 0.0643 | val 0.1280 dice 0.8898 J 0.8201 | 56s
+14:27:25 ep  25 | train 0.0598 | val 0.1255 dice 0.8908 J 0.8214 | 56s
+14:28:21 ep  26 | train 0.0641 | val 0.1439 dice 0.8800 J 0.8070 | 56s
+14:28:21 early stop at epoch 26; best epoch 17 (val loss 0.1224)
+14:28:45 [rafm_translite seed 42] TEST dice 0.9165  J 0.8530

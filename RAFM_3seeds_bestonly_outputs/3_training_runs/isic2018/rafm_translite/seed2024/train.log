@@ -1,0 +1,41 @@
+15:53:35 start on 1 GPU [0]: batch 24, no data parallelism
+15:54:53 ep   1 | train 0.4473 | val 0.3605 dice 0.7433 J 0.6318 | 77s *
+15:55:36 ep   2 | train 0.2723 | val 0.2470 dice 0.7962 J 0.6973 | 43s *
+15:56:20 ep   3 | train 0.2025 | val 0.2546 dice 0.8038 J 0.7018 | 43s
+15:57:03 ep   4 | train 0.1805 | val 0.1950 dice 0.8471 J 0.7664 | 43s *
+15:57:46 ep   5 | train 0.1664 | val 0.1914 dice 0.8540 J 0.7739 | 43s *
+15:58:30 ep   6 | train 0.1569 | val 0.1827 dice 0.8506 J 0.7678 | 44s *
+15:59:14 ep   7 | train 0.1494 | val 0.1759 dice 0.8503 J 0.7679 | 43s *
+15:59:57 ep   8 | train 0.1418 | val 0.1660 dice 0.8654 J 0.7882 | 43s *
+16:00:41 ep   9 | train 0.1367 | val 0.1854 dice 0.8532 J 0.7763 | 44s
+16:01:24 ep  10 | train 0.1308 | val 0.1605 dice 0.8694 J 0.7934 | 43s *
+16:02:12 ep  11 | train 0.1286 | val 0.1785 dice 0.8576 J 0.7814 | 47s
+16:03:01 ep  12 | train 0.1245 | val 0.1513 dice 0.8721 J 0.7961 | 50s *
+16:03:45 ep  13 | train 0.1184 | val 0.1616 dice 0.8680 J 0.7885 | 44s
+16:04:28 ep  14 | train 0.1135 | val 0.1551 dice 0.8729 J 0.7987 | 43s
+16:05:12 ep  15 | train 0.1127 | val 0.1657 dice 0.8651 J 0.7895 | 44s
+16:05:56 ep  16 | train 0.1053 | val 0.1524 dice 0.8790 J 0.8071 | 44s
+16:06:42 ep  17 | train 0.1036 | val 0.1574 dice 0.8671 J 0.7883 | 46s
+16:07:29 ep  18 | train 0.1040 | val 0.1616 dice 0.8681 J 0.7909 | 47s
+16:08:13 ep  19 | train 0.0981 | val 0.1504 dice 0.8785 J 0.8078 | 45s *
+16:09:01 ep  20 | train 0.0929 | val 0.1663 dice 0.8710 J 0.7963 | 47s
+16:09:51 ep  21 | train 0.0880 | val 0.1455 dice 0.8840 J 0.8137 | 50s *
+16:10:39 ep  22 | train 0.0931 | val 0.1565 dice 0.8709 J 0.7950 | 48s
+16:11:23 ep  23 | train 0.0883 | val 0.1502 dice 0.8789 J 0.8075 | 44s
+16:12:07 ep  24 | train 0.0870 | val 0.1445 dice 0.8826 J 0.8113 | 44s *
+16:12:51 ep  25 | train 0.0882 | val 0.1569 dice 0.8724 J 0.7999 | 44s
+16:13:35 ep  26 | train 0.0855 | val 0.1463 dice 0.8819 J 0.8108 | 44s
+16:14:19 ep  27 | train 0.0803 | val 0.1469 dice 0.8805 J 0.8096 | 44s
+16:15:03 ep  28 | train 0.0789 | val 0.1599 dice 0.8778 J 0.8050 | 44s
+16:15:47 ep  29 | train 0.0789 | val 0.1429 dice 0.8876 J 0.8190 | 44s *
+16:16:31 ep  30 | train 0.0743 | val 0.1432 dice 0.8855 J 0.8158 | 44s
+16:17:15 ep  31 | train 0.0753 | val 0.1650 dice 0.8810 J 0.8126 | 44s
+16:17:58 ep  32 | train 0.0710 | val 0.1515 dice 0.8773 J 0.8043 | 44s
+16:18:42 ep  33 | train 0.0736 | val 0.1496 dice 0.8793 J 0.8097 | 43s
+16:19:25 ep  34 | train 0.0702 | val 0.1740 dice 0.8655 J 0.7860 | 44s
+16:20:09 ep  35 | train 0.0693 | val 0.1521 dice 0.8797 J 0.8067 | 44s
+16:20:52 ep  36 | train 0.0733 | val 0.1499 dice 0.8745 J 0.8021 | 44s
+16:21:36 ep  37 | train 0.0652 | val 0.1563 dice 0.8783 J 0.8073 | 44s
+16:22:20 ep  38 | train 0.0642 | val 0.1503 dice 0.8835 J 0.8145 | 44s
+16:22:20 early stop at epoch 38; best epoch 29 (val loss 0.1429)
+16:22:45 [rafm_translite seed 2024] TEST dice 0.9464  J 0.9020

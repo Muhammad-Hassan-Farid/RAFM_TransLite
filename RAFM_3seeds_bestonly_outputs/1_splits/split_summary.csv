@@ -1,0 +1,5 @@
+,isic2016,isic2017,isic2018
+n_train,4860,7200,5601
+train_lesions,810,1800,1867
+n_val,90,200,208
+n_test,379,600,1000

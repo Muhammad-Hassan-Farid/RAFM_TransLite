@@ -37,24 +37,8 @@ If your GPU requires reduced memory, you may add `--batch-size 12`, but then **r
 
 For a no-training check first: `python RUN_REVIEWER_ABLATIONS.py --smoke-test`.
 
-## 4. Which 12 experiments?
 
-**Six existing manuscript comparisons:** `baseline`, `baseline_raam`, `baseline_rafm`, `raam_swin`, `rafm_swin`, `rafm_translite`.
-
-**Six additional controls requested by the reviewers:**
-
-| Code name | Reviewer question addressed |
-|---|---|
-| `skip_conv3` | Is an ordinary skip convolution sufficient? |
-| `skip_cbam` | Does established channel-spatial attention match RAFM? |
-| `rafm_no_region` | Does the regional component contribute? |
-| `rafm_no_global` | Does global context contribute? |
-| `rafm_dwconv3` | Can a convolutional bottleneck replace FMTB? |
-| `rafm_deep_only` | Does modulation at all skip levels matter? |
-
-All model comparisons use identical training and evaluation settings apart from their specified architecture. Parameter counts may differ, and all differences are reported.
-
-## 5. Outputs
+## 4. Outputs
 
 The single runner produces these files in `ablation_outputs/`:
 

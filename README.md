@@ -3,7 +3,7 @@
 PyTorch implementation and trained checkpoints for RAFM-TransLite skin-lesion
 segmentation. The repository includes training code, a standalone evaluation
 script, result summaries, and best-validation checkpoints for ISIC 2016, 2017,
-and 2018. It does **not** include ISIC or PH2 image/mask datasets.
+and 2018.
 
 This is research code, not a medical device or a clinically validated system.
 No software license has been selected yet; until a license is added, reuse and

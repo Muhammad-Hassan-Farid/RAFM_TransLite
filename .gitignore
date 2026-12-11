@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local datasets and runtime outputs
+/data/
+/ISIC*_official/
+/runs/
+/evaluation/
+/evaluation_results/
+/ablation_outputs/
+
+# Generated PH2 cache (contains dataset images and masks)
+/RAFM_3seeds_bestonly_PH2_outputs/1_ph2_256x256/
+
+# Machine-specific training metadata and logs
+/RAFM_3seeds_bestonly_outputs/1_splits/*/split_info.json
+/RAFM_3seeds_bestonly_outputs/1_splits/*/split_manifest.json
+/RAFM_3seeds_bestonly_outputs/3_training_runs/*/train_config.json
+*.log

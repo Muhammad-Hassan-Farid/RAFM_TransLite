@@ -9,7 +9,7 @@ See rafm/ddp.py.
 
 Examples
     python train.py                                   # rafm_translite, seed 42, all GPUs
-    python RUN_REVIEWER_ABLATIONS.py --data-root /path/to/ISIC2017_official # one seed per configuration
+    python train.py --data-root /path/to/ISIC2017 --dataset-name isic2017 --gpus 0
     python train.py --gpus 1 --seeds 42               # one run on GPU 1
     python train.py --force-retrain                   # ignore existing best.pt checkpoints
 
